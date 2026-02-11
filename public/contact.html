@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - My Web App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🌐 My Web App</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Get in Touch</h1>
+      <p>We'd love to hear from you! Fill out the form below to send us a message.</p>
+    </section>
+
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" name="message" placeholder="Your message here..." required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+      <div id="message"></div>
+    </form>
+
+    <section class="hero">
+      <h2>📞 Direct Contact Info</h2>
+      <p><strong>Email:</strong> contact@example.com</p>
+      <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+      <p><strong>Address:</strong> 123 Tech Street, Silicon Valley, CA 94025</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Web App. Built with ❤️ using Node.js & Express</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

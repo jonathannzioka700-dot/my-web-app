@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - My Web App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🌐 My Web App</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Welcome to My Web App</h1>
+      <p>A fully functional, modern lightweight web app with interactive features.</p>
+    </section>
+
+    <!-- Dashboard Stats -->
+    <section class="hero">
+      <h2>📊 Dashboard</h2>
+      <div id="statsContainer"></div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="hero">
+      <h2>🔍 Search Everything</h2>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search todos, notes, contacts...">
+        <select id="searchType">
+          <option value="">All Types</option>
+          <option value="todos">Todos</option>
+          <option value="notes">Notes</option>
+          <option value="contacts">Contacts</option>
+        </select>
+      </div>
+      <div id="searchResults"></div>
+    </section>
+
+    <!-- Time Section -->
+    <section class="hero">
+      <h2>⏰ Check Time</h2>
+      <p>Click the button below to get the current server time.</p>
+      <button id="showTime">Show Current Time</button>
+      <p id="currentTime"></p>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="hero">
+      <h2>💡 Daily Inspiration</h2>
+      <p id="quoteText">Click the button to get an inspiring quote</p>
+      <button id="getQuoteBtn">Get a Quote</button>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="hero">
+      <h2>🧮 Calculator</h2>
+      <div class="calculator">
+        <div class="calculator-display" id="calculatorDisplay">0</div>
+        <div class="calculator-grid">
+          <button class="calc-btn clear" data-value="C">C</button>
+          <button class="calc-btn operator" data-value="/">/</button>
+          <button class="calc-btn operator" data-value="*">*</button>
+          <button class="calc-btn operator" data-value="-">-</button>
+          <button class="calc-btn" data-value="7">7</button>
+          <button class="calc-btn" data-value="8">8</button>
+          <button class="calc-btn" data-value="9">9</button>
+          <button class="calc-btn operator" data-value="+">+</button>
+          <button class="calc-btn" data-value="4">4</button>
+          <button class="calc-btn" data-value="5">5</button>
+          <button class="calc-btn" data-value="6">6</button>
+          <button class="calc-btn equals" data-value="=">=</button>
+          <button class="calc-btn" data-value="1">1</button>
+          <button class="calc-btn" data-value="2">2</button>
+          <button class="calc-btn" data-value="3">3</button>
+          <button class="calc-btn" data-value="0" style="grid-column: span 2;">0</button>
+          <button class="calc-btn" data-value=".">.</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timer/Stopwatch Section -->
+    <section class="hero">
+      <h2>⏱️ Timer & Stopwatch</h2>
+      <div class="timer-display" id="timerDisplay">00:00:00</div>
+      <div class="timer-inputs">
+        <div class="timer-input-group">
+          <label>Hours</label>
+          <input type="number" id="timerHours" min="0" max="23" value="0">
+        </div>
+        <div class="timer-input-group">
+          <label>Minutes</label>
+          <input type="number" id="timerMinutes" min="0" max="59" value="0">
+        </div>
+        <div class="timer-input-group">
+          <label>Seconds</label>
+          <input type="number" id="timerSeconds" min="0" max="59" value="0">
+        </div>
+      </div>
+      <div class="timer-controls">
+        <button id="timerStart">▶️ Start</button>
+        <button id="timerPause">⏸️ Pause</button>
+        <button id="timerReset">🔄 Reset</button>
+        <button id="timerSet">⏲️ Set Time</button>
+      </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section class="hero">
+      <h2>📝 Quick Notes</h2>
+      <div class="form-group">
+        <input type="text" id="notesTitle" placeholder="Note title...">
+      </div>
+      <div class="form-group">
+        <textarea id="notesContent" placeholder="Write your note here..."></textarea>
+      </div>
+      <button id="addNoteBtn">📌 Add Note</button>
+      <div class="notes-grid" id="notesList"></div>
+    </section>
+
+    <!-- Todo List Section -->
+    <section class="todo-container">
+      <h2>📝 My Todo List</h2>
+      <div class="todo-input-group">
+        <input type="text" id="todoInput" placeholder="Add a new todo item...">
+        <button id="addTodoBtn">Add</button>
+      </div>
+      <ul id="todoList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Web App. Built with ❤️ using Node.js & Express</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

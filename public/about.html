@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - My Web App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🌐 My Web App</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>About This App</h1>
+      <p>A modern, lightweight web application built with cutting-edge web technologies.</p>
+    </section>
+
+    <section class="hero">
+      <h2>🛠️ Built With</h2>
+      <p><strong>Backend:</strong> Node.js & Express.js - A fast, unopinionated, minimalist web framework for Node.js</p>
+      <p><strong>Frontend:</strong> Vanilla HTML5, CSS3, and JavaScript - No frameworks, just pure modern web standards</p>
+      <p><strong>Storage:</strong> JSON-based file storage for simplicity and portability</p>
+    </section>
+
+    <section class="hero">
+      <h2>✨ Core Features</h2>
+      <ul style="text-align: left; display: inline-block;">
+        <li>🌓 Dark/Light mode toggle with persistent preferences</li>
+        <li>📝 Interactive todo list with add, complete, and delete functionality</li>
+        <li>💡 Inspirational quotes generator</li>
+        <li>⏰ Real-time clock fetching from server</li>
+        <li>📧 Contact form with backend validation and storage</li>
+        <li>📱 Fully responsive design for mobile, tablet, and desktop</li>
+        <li>🎨 Beautiful gradients and smooth animations</li>
+        <li>⚡ Lightning-fast performance</li>
+      </ul>
+    </section>
+
+    <section class="hero">
+      <h2>🆕 Advanced Features</h2>
+      <ul style="text-align: left; display: inline-block;">
+        <li>🧮 <strong>Calculator:</strong> Full-featured scientific calculator with all operations</li>
+        <li>⏱️ <strong>Timer & Stopwatch:</strong> Flexible timer with custom duration setting</li>
+        <li>📌 <strong>Notes:</strong> Create, edit, and delete personal notes with rich content</li>
+        <li>🔍 <strong>Universal Search:</strong> Search across todos, notes, and contacts instantly</li>
+        <li>📊 <strong>Statistics Dashboard:</strong> Real-time analytics of your productivity</li>
+        <li>🎯 <strong>Advanced Filtering:</strong> Filter search results by type (todos, notes, contacts)</li>
+        <li>🔔 <strong>Toast Notifications:</strong> Beautiful notifications for all user actions</li>
+        <li>🎯 <strong>Responsive UI Components:</strong> Modals, cards, and interactive elements</li>
+      </ul>
+    </section>
+
+    <section class="hero">
+      <h2>🎯 Why This App?</h2>
+      <p>This application demonstrates best practices in modern web development:</p>
+      <ul style="text-align: left; display: inline-block;">
+        <li>Clean, readable, and maintainable code</li>
+        <li>RESTful API design principles</li>
+        <li>Responsive and accessible UI/UX</li>
+        <li>Progressive enhancement approach</li>
+        <li>No dependencies bloat - only Express.js on the backend</li>
+        <li>Real-time statistics and analytics</li>
+        <li>Complete CRUD operations for all data models</li>
+        <li>Cross-browser compatibility</li>
+      </ul>
+    </section>
+
+    <section class="hero">
+      <h2>📊 API Endpoints</h2>
+      <p style="text-align: left;"><strong>Time:</strong> GET /api/time</p>
+      <p style="text-align: left;"><strong>Todos:</strong> GET/POST /api/todos, PUT/DELETE /api/todos/:id</p>
+      <p style="text-align: left;"><strong>Notes:</strong> GET/POST /api/notes, PUT/DELETE /api/notes/:id</p>
+      <p style="text-align: left;"><strong>Contacts:</strong> GET/POST /api/contact</p>
+      <p style="text-align: left;"><strong>Quotes:</strong> GET /api/quote</p>
+      <p style="text-align: left;"><strong>Stats:</strong> GET /api/stats</p>
+      <p style="text-align: left;"><strong>Search:</strong> GET /api/search?q=query&type=type</p>
+    </section>
+
+    <section class="hero">
+      <h2>🚀 Getting Started</h2>
+      <p>To get this app running:</p>
+      <ol style="text-align: left; display: inline-block;">
+        <li>Install Node.js (v14 or higher)</li>
+        <li>Run <code>npm install</code> to install dependencies</li>
+        <li>Run <code>npm start</code> to start the server</li>
+        <li>Open <code>http://localhost:3000</code> in your browser</li>
+        <li>Start exploring all the features!</li>
+      </ol>
+    </section>
+
+    <section class="hero">
+      <h2>📁 Project Structure</h2>
+      <p style="text-align: left;"><code>
+        my-web-app/<br>
+        ├── server.js (Express backend)<br>
+        ├── package.json (Dependencies)<br>
+        ├── data/ (JSON data storage)<br>
+        └── public/<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;├── index.html<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;├── about.html<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;├── contact.html<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;├── css/style.css (All styling)<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;└── js/script.js (All functionality)<br>
+      </code></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Web App. Built with ❤️ using Node.js & Express</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
